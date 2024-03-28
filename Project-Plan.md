@@ -1,16 +1,22 @@
 # Genome Analysis Project Plan 
-### Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”, 2017, Thrash _et al._
-### Mariam Alabi
-
-# Table of Contents 
+## Table of Contents 
 [Introduction](#introduction)
 
-# Introduction <a id="introduction"></a>
+[Workflow](#workflow)
 
-Runoff of fertilizers into waters promote the growth of bacterioplankton, who in turn consume the oxygen leading to hypoxic waters. One of the biggest victims is the Northern Gulf of Mexico "Dead Zone", beginning at the Mississpi River towards the Texas coast, stretching ~7,000 miles 
+[Data Organization](#dataorg)
 
-![image](https://github.com/malabi3393/genome_analysis/assets/66332965/b619c4e0-c529-4877-8dc3-4d5e0cfd7de9)
-Source: https://www.epa.gov/system/files/styles/large/private/images/2022-06/rabalais-turner-2019.png?itok=01Qu2EBD
+### Introduction <a id="introduction"></a>
+
+It is known that many species of bacterioplankton inhabit the nGOM, but little is known of their taxonomy and the genes that are expressed by these organisms. Insight into this can determine the metabolic process that contribute to the low dissolved oxygen of these waters. 
+
+### Workflow <a id="workflow"></a>
+
+INSERT FLOW CHART HERE 
+
+<centre> **Figure 1.** Diagram Representing the workflow</centre>
+
+### Data Organization <a id="dataorg"></a>
 
 
 
