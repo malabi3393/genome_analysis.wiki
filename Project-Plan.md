@@ -87,7 +87,7 @@ Use BWA to map the unassembled raw DNA data to our assembled bins to determine w
 
 Estimated time: 6 hours
 
-Due: April 30
+Due: April 30, 2024
 
 ### 10. Post-Mapping Analysis
 
