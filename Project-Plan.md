@@ -12,9 +12,56 @@ It is known that many species of bacterioplankton inhabit the nGOM, but little i
 
 ### Workflow <a id="workflow"></a>
 
-![image](https://github.com/malabi3393/genome_analysis/assets/66332965/0a25c650-aad0-4a21-a39a-9ef17b6a1da2) 
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/a24632ea-9eef-4c77-b2d7-c8dea9ae1d82)
 
 <centre> **Figure 1.** Diagram Representing the workflow</centre>
+
+1. Read quality control 
+Check the quality of the short paired Illumina reads. Done using FastQC. 
+Estimated time: 15 minutes 
+Due: April 4, 2024 
+
+2. DNA Assembly 
+Assemble the DNA metagenome using Megahit. 
+Estimated time: 6 hours 
+Due: April 12, 2024
+
+3. Assembly Evaluation
+Assess the quality of our assembled metagenome with CheckM.
+Estimated time: 2 hours
+Due: April 15, 2024
+
+4. Binning
+Use Metabat to classify the contigs to different organisms.
+Estimated time: 30 minutes 
+Due: April 18, 2024
+
+5. Binning Evaluation
+Assess the quality of our binning using CheckM
+Estimated time: 2 hours
+Due: April 23, 2024
+
+6. Functional Annotation
+Use Prokka to discover what genes are in the genomes of the organisims
+Estimated time: 1 hour 
+Due: April 23, 2024
+
+7. Mapping of RNA to DNA 
+Use BWA to map the assembled DNA genomes to the RNA contigs, to know which genes the organisms express. 
+Estimated time: 6 hours
+Due date: April 25, 2024
+
+8. RNA read counting
+Use HTSeq to analyze the differential expression of genes within and between organisms 
+Estimated time: 1 hour
+Due date: April 26, 2024
+
+9. Mapping of unassembled DNA to DNA bins 
+Use BWA to map the unassembled raw DNA data to our assembled bins to determine which bins come from which sample
+Estimated time: 6 hours
+Due: April 30
+
+
 
 ### Data Organization <a id="dataorg"></a>
 
