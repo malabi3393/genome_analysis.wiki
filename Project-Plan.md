@@ -12,7 +12,7 @@ It is known that many species of bacterioplankton inhabit the nGOM, but little i
 
 ### Workflow <a id="workflow"></a>
 
-INSERT FLOW CHART HERE 
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/0a25c650-aad0-4a21-a39a-9ef17b6a1da2) 
 
 <centre> **Figure 1.** Diagram Representing the workflow</centre>
 
