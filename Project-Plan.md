@@ -107,5 +107,8 @@ Due: May 8, 2024
 
 
 ### Data Organization <a id="dataorg"></a>
+Each step described above will be designated its own directory and named according to the step number. For example, a possible name for step 1 would be:
+
+1_read_quality_control
 
  
