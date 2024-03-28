@@ -2,7 +2,7 @@
 # Table of Contents 
 [Introduction](#introduction)
 ## Pages 
-[Project Plan]
+[Project Plan](https://github.com/malabi3393/genome_analysis/wiki/Project-Plan)
 
 # Introduction <a id="introduction"></a>
 
