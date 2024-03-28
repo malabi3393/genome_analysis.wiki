@@ -17,7 +17,7 @@ It is known that many species of bacterioplankton inhabit nGOM, but little is kn
 
 
 
-<centre> **Figure 1.** Diagram Representing the workflow</centre>
+<centre> **Figure 1.** Diagram Representing the workflow. The program required, the estimated time frame and projected due date is included for each node in the flowchart</centre>
 
 ### 1. Read quality control 
 Check the quality of the short paired Illumina reads. Done using FastQC. 
