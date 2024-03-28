@@ -13,65 +13,96 @@ It is known that many species of bacterioplankton inhabit the nGOM, but little i
 ### Workflow <a id="workflow"></a>
 
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/a24632ea-9eef-4c77-b2d7-c8dea9ae1d82)
+[Download as PDF](https://github.com/malabi3393/genome_analysis/files/14791757/project_wrkflow.drawio.pdf)
+
+
 
 <centre> **Figure 1.** Diagram Representing the workflow</centre>
 
-1. Read quality control 
+### 1. Read quality control 
 Check the quality of the short paired Illumina reads. Done using FastQC. 
+
 Estimated time: 15 minutes 
+
 Due: April 4, 2024 
 
-2. DNA Assembly 
+### 2. DNA Assembly 
+
 Assemble the DNA metagenome using Megahit. 
+
 Estimated time: 6 hours 
+
 Due: April 12, 2024
 
-3. Assembly Evaluation
+### 3. Assembly Evaluation
+
 Assess the quality of our assembled metagenome with CheckM.
+
 Estimated time: 2 hours
+
 Due: April 15, 2024
 
-4. Binning
+### 4. Binning
+
 Use Metabat to classify the contigs to different organisms.
+
 Estimated time: 30 minutes 
+
 Due: April 18, 2024
 
-5. Binning Evaluation
+### 5. Binning Evaluation
+
 Assess the quality of our binning using CheckM
+
 Estimated time: 2 hours
+
 Due: April 23, 2024
 
-6. Functional Annotation
-Use Prokka to discover what genes are in the genomes of the organisims
+### 6. Functional Annotation
+Use Prokka to discover what genes are in the genomes of the organisms
+
 Estimated time: 1 hour 
+
 Due: April 23, 2024
 
-7. Mapping of RNA to DNA 
+### 7. Mapping of RNA to DNA 
+
 Use BWA to map the assembled DNA genomes to the RNA contigs, to know which genes the organisms express. 
+
 Estimated time: 6 hours
+
 Due date: April 25, 2024
 
-8. RNA read counting
+### 8. RNA read counting
+
 Use HTSeq to analyze the differential expression of genes within and between organisms 
+
 Estimated time: 1 hour
+
 Due date: April 26, 2024
 
-9. Mapping of unassembled DNA to DNA bins 
+### 9. Mapping of unassembled DNA to DNA bins 
+
 Use BWA to map the unassembled raw DNA data to our assembled bins to determine which bins come from which sample
+
 Estimated time: 6 hours
+
 Due: April 30
 
+### 10. Post-Mapping Analysis
 
+Extract extra data about our mapping using SAMtools
 
-### Data Organization <a id="dataorg"></a>
+Estimated time: 6 hours
 
+Due: May 4, 2024
 
+### 11. Phylogenetic placement 
 
+Use Phylophlan to construct a phylogeny tree of the metagenome
 
+Estimated time: 6 hours 
 
-References 
-https://serc.carleton.edu/microbelife/topics/deadzone/index.html#:~:text=The%20zone%20occurs%20between%20the,to%20the%20upper%20Texas%20coast.&text=The%20Gulf%20of%20Mexico%20dead%20zone%20varies%20in%20size%20annually,to%20the%20westernmost%20Texas%20coast.
-
-
+Due: May 8, 2024
 
  
