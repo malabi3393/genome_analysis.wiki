@@ -100,8 +100,35 @@ Due: May 4, 2024
 
 
 ### Data Organization <a id="dataorg"></a>
-Each step described above will be designated its own directory and named according to the step number. For example, a possible name for step 1 would be:
+Each step described above will be designated its own directory and named according to the step number. I plan on following the directory structure as shown below:
 
-1_read_quality_control
+```
+genome_analysis/
+│
+├── 0_rawdata/
+│   └── 3_Thrash_2017/
+│      ├── DNA_trimmed/
+│      └── RNA_untrimmed/
+├── 1_read_quality_control/
+│   ├── run_quality_control.sh
+│   └── DNA_trimmed_results
+├── 3_assembly_evaluation/
+│   └── documentation.md
+├── 4_binning/
+│   └── documentation.md
+├── 5_binning_evaluation/
+│   └── documentation.md
+├── 6_functional_annotation/
+│   └── documentation.md
+├── 7_mapping_rna_bin/
+│   └── documentation.md
+├── 8_rna_read_count/
+│   └── documentation.md
+├── 9_phylogenetic_placement/
+│   └── documentation.md
+├── 10_map_unassembled_dna/
+│   └── documentation.md
+└── README.md
 
+```
  
