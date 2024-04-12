@@ -12,9 +12,9 @@ It is known that many species of bacterioplankton inhabit nGOM, but little is kn
 
 ### Workflow <a id="workflow"></a>
 
-![image](https://github.com/malabi3393/genome_analysis/assets/66332965/a24632ea-9eef-4c77-b2d7-c8dea9ae1d82)
-[Download as PDF](https://github.com/malabi3393/genome_analysis/files/14791757/project_wrkflow.drawio.pdf)
+![project_wrkflow drawio](https://github.com/malabi3393/genome_analysis/assets/66332965/88dd5731-6078-4e65-9196-86b4e15f2979)
 
+[Download as PDF](https://github.com/malabi3393/genome_analysis/files/14958297/project_wrkflow.drawio.pdf)
 
 
 <centre> **Figure 1.** Diagram Representing the workflow. The program required, the estimated time frame and projected due date is included for each node in the flowchart</centre>
@@ -36,7 +36,7 @@ Due: April 12, 2024
 
 ### 3. Assembly Evaluation
 
-Assess the quality of our assembled metagenome with CheckM.
+Assess the quality of our assembled metagenome with Quast.
 
 Estimated time: 2 hours
 
@@ -65,9 +65,9 @@ Estimated time: 1 hour
 
 Due: April 23, 2024
 
-### 7. Mapping of RNA to DNA 
+### 7. Mapping of RNA to each bin 
 
-Use BWA to map the assembled DNA genomes to the RNA contigs, to know which genes the organisms express. 
+Use BWA to map the RNA reads to each bin to check for expression of genes
 
 Estimated time: 6 hours
 
@@ -81,29 +81,22 @@ Estimated time: 1 hour
 
 Due date: April 26, 2024
 
-### 9. Mapping of unassembled DNA to DNA bins 
 
-Use BWA to map the unassembled raw DNA data to our assembled bins to determine which bins come from which sample
-
-Estimated time: 6 hours
-
-Due: April 30, 2024
-
-### 10. Post-Mapping Analysis
-
-Extract extra data about our mapping using SAMtools
-
-Estimated time: 6 hours
-
-Due: May 4, 2024
-
-### 11. Phylogenetic placement 
+### 9. Phylogenetic placement 
 
 Use Phylophlan to construct a phylogeny tree of the metagenome
 
 Estimated time: 6 hours 
 
-Due: May 8, 2024
+Due: May 1, 2024
+
+### 10. Mapping of unassembled DNA to DNA bins 
+
+Use BWA to map the unassembled raw DNA data to our assembled bins to determine which bins come from which sample. In addition, extract extra data about our mapping using SAMtools
+
+Estimated time: 10 hours
+
+Due: May 4, 2024
 
 
 ### Data Organization <a id="dataorg"></a>
