@@ -11,9 +11,9 @@
 It is known that many species of bacterioplankton inhabit nGOM, but little is known of their taxonomy and the genes that are expressed by these organisms. Insight into this can determine the metabolic process that contribute to the low dissolved oxygen of these waters. 
 
 ### Workflow <a id="workflow"></a>
-![project_wrkflow drawio](https://github.com/malabi3393/genome_analysis/assets/66332965/bc33d13e-ab7c-4304-b104-cc7d57ef6d62)
+![project_wrkflow drawio](https://github.com/malabi3393/genome_analysis/assets/66332965/3eeb8f32-d93c-4063-aeff-dd71a790c49f)
 
-[Download as PDF](https://github.com/malabi3393/genome_analysis/files/14958939/project_wrkflow.drawio.pdf)
+[project_wrkflow.drawio.pdf](https://github.com/malabi3393/genome_analysis/files/14960756/project_wrkflow.drawio.pdf)
 
 
 <centre> **Figure 1.** Diagram Representing the workflow. The program required, the estimated time frame and projected due date is included for each node in the flowchart</centre>
