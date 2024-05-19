@@ -8,6 +8,8 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 
 **Binning.** A total of 58 bins were formed, 26 and 32 for metagenomes SRR4342129 and SRR4342133 respectively. The quality of the bins were assessed and filtered based on their completeness and contamination scores. Completeness assesses to what degree the bin represents a complete genome and contamination score the degree to which the DNA in the bin comes from an organism outside the one of interest. With that, the five bins of the highest quality were used for the rest of the downstream analysis (Table 1). 
 
+**Functional Annotation.** For the highest quality bins, Prokka was used to determine what genes are in each bin. For each bin, the genes were filtered for count greater than five (Tables 2-6). For each bin, the most common gene was “hypothetical protein”, meaning that an open reading frame (ORF) has been identified, but there is no sufficient evidence in the database searched to map the ORF to a particular gene. This lack of evidence could indicate the discovery of a novel protein, or perhaps the gene has been discovered by previous researchers, but has not been well documented in the genomic database. 
+
 ## Figures and Tables 
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/8a1542d5-7419-4f46-ab92-c756da55dcd9)
 
@@ -16,4 +18,14 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 **Table 1.** The best quality bins out of the 58 obtained from metagenomes SRR4342129 and SRR4342133. Titled according to the bin number and the metagenome the bin came from. Along with completeness and contamination, the total number of genomes, the mean contig length and the N50 is reported.  
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/87f300ca-2026-4ee4-ab8e-71ad73d28c2f)
 
+**Table 2.**
+![bin2_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/9b732454-119e-4d3f-98c0-99e3a4ae55bd)
+**Table 3.**
+![bin14_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/d92c3b83-d70c-4b80-8097-0a832523ff47)
+**Table 4.**
+![bin15_129genes](https://github.com/malabi3393/genome_analysis/assets/66332965/5736bfed-6c72-41a7-8c7e-7faebcb15aaa)
+**Table 5.**
+![bin15_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/a7a8b099-6c1a-4371-ad7d-f9987d67fa1a)
+**Table 6.**
+![bin17_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/98948ef0-ea76-4443-bdc2-c94278065ec9)
 
