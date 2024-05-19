@@ -10,7 +10,7 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 
 **Functional Annotation.** For the highest quality bins, Prokka was used to determine what genes are in each bin. For each bin, the genes were filtered for count greater than five (Tables 2-6). For each bin, the most common gene was “hypothetical protein”, meaning that an open reading frame (ORF) has been identified, but there is no sufficient evidence in the database searched to map the ORF to a particular gene. This lack of evidence could indicate the discovery of a novel protein, or perhaps the gene has been discovered by previous researchers, but has not been well documented in the genomic database. 
 
-**Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure X). For each bin, a majority of the genes were not aligned or contained no feature.  
+**Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure 2). For each bin, a majority of the genes were not aligned or contained no feature.  
 
 ## Figures and Tables 
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/8a1542d5-7419-4f46-ab92-c756da55dcd9)
