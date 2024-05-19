@@ -1,1 +1,8 @@
-Coming Soon ...
+DNA and RNA seq data were obtained from NCBI with accession numbers SRR4342129 and SRR4342133 for DNA, and SRR4342137 and SRR4342139 for the RNA sequences as a “fastq.gz” format.  The genomic data obtained from Thrash et al. was sequenced using Illumina HiSeq 2000 (Thrash et al. 2017). The DNA was sequenced using a paired-end library, and so there are two files for each DNA sample. The quality of the DNA sequence reads was assessed using FastQC. 
+
+Following the quality check of DNA genomic data, two metagenomes were assembled using MEGAHit and their quality was assessed with QUAST. Two attempts of binning were made with MetaBat, once where the metagenomes were binned together, and another time where each of the metagenomes were separately binned and their quality was assessed with CheckM. Using the statistics generated from CheckM, the bins were ordered and filtered based on their completeness and contamination scores. The five bins of top quality were used for the rest of the analyses going forward.
+
+Prokka was used to determine the genes present in each bin. For each bin, the genes were filtered for count greater than five.
+The RNA-seq data was mapped to each bin to check for expression of genes. Differential gene expression was done with HTSeq. 
+
+Taxonomy for each bin was assigned using Phyloplan, with the database used for mapping found at /proj/uppmax2024-2-7/Genome_Analysis/conda_envs/SGB/phylophlan_database
