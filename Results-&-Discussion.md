@@ -10,6 +10,8 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 
 **Functional Annotation.** For the highest quality bins, Prokka was used to determine what genes are in each bin. For each bin, the genes were filtered for count greater than five (Tables 2-6). For each bin, the most common gene was “hypothetical protein”, meaning that an open reading frame (ORF) has been identified, but there is no sufficient evidence in the database searched to map the ORF to a particular gene. This lack of evidence could indicate the discovery of a novel protein, or perhaps the gene has been discovered by previous researchers, but has not been well documented in the genomic database. 
 
+**Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure X). For each bin, a majority of the genes were not aligned or contained no feature.  
+
 ## Figures and Tables 
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/8a1542d5-7419-4f46-ab92-c756da55dcd9)
 
@@ -19,7 +21,7 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/87f300ca-2026-4ee4-ab8e-71ad73d28c2f)
 
 **Table 2.**
-![bin2_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/9b732454-119e-4d3f-98c0-99e3a4ae55bd)
+![max-width: 10%](https://github.com/malabi3393/genome_analysis/assets/66332965/9b732454-119e-4d3f-98c0-99e3a4ae55bd)
 **Table 3.**
 ![bin14_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/d92c3b83-d70c-4b80-8097-0a832523ff47)
 **Table 4.**
@@ -28,4 +30,7 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 ![bin15_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/a7a8b099-6c1a-4371-ad7d-f9987d67fa1a)
 **Table 6.**
 ![bin17_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/98948ef0-ea76-4443-bdc2-c94278065ec9)
+
+![heatmap](https://github.com/malabi3393/genome_analysis/assets/66332965/d1e5b6f2-2f1d-4f47-b338-f0ef4aa76c9b)
+**Figure 2.**
 
