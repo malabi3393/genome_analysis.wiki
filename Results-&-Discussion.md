@@ -12,6 +12,9 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 
 **Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure 2). For each bin, a majority of the genes were not aligned or contained no feature.  
 
+**Taxonomic Assignment.** Phylophlan attempted to assign a taxonomy to each of the bins. Out of the 58 bins, 20 were assigned to a taxonomy (Table X). As for the rest of the bins, they are “close to an SGB not present in the SGB.Jan21 database”. Of the assigned bins, 15 of the bins were labeled as Proteobacteria, one as Firmicutes, one as Cyanobacteria and four as Actinobacteria.
+
+
 ## Figures and Tables 
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/8a1542d5-7419-4f46-ab92-c756da55dcd9)
 
@@ -33,4 +36,8 @@ Figure 1 shows the statistics outputted by FastQC. Of note, per sequence GC cont
 
 ![heatmap](https://github.com/malabi3393/genome_analysis/assets/66332965/d1e5b6f2-2f1d-4f47-b338-f0ef4aa76c9b)
 **Figure 2.**
+
+**Table 7.** Taxonomic Placement
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/df344093-c58d-4482-a40c-1897635b0749)
+
 
