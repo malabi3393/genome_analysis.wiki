@@ -13,7 +13,9 @@ The quality of the bins were assessed and filtered based on their completeness a
  
 **Functional Annotation.** For the highest quality bins, Prokka was used to determine what genes are present in each bin. Doing so provides insight to the functional role of each bin in hypoxic marine environments. For each bin, the genes were filtered for count greater than 5 (Tables 4-8). For each bin, the most common gene was “hypothetical protein”, meaning that an open reading frame (ORF) was identified, but there was no sufficient evidence in the database searched to map the ORF to a particular gene. This lack of evidence could indicate the discovery of a novel protein, or perhaps the gene has been discovered by previous researchers, but has not been well documented in the genomic database. 
 
-**Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure 3). This can identify the specific roles each bin in hypoxic marine environments. For each bin, the majority of genes were either not aligned, indicating the read is not aligned to the reference genome or contained no feature, meaning the read could not be assigned to a feature.  
+Comparing the genes in each bin, they share 266 genes. Bin 15 from sample SRR4342129 has 424 unique genes, bin 17 from sample SRR4342133 has 200, bin 2 from sample SRR4342133 has 166, bin 14 from sample SRR4342133 has 99 and bin 15 from sample SRR4342133 has 290. While looking at these numbers alone is not very helpful, it could act as further proof that these are distinct species with different function in hypoxic waters (Figure 3). 
+
+**Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure 4). This can identify the specific roles each bin in hypoxic marine environments. For each bin, the majority of genes were either not aligned, indicating the read is not aligned to the reference genome or contained no feature, meaning the read could not be assigned to a feature.  
 Looking at the genes expressed can aid in understanding how well the microbial bins function in low oxygen stress. For example, in bin 17 the gene DnaK chaperone is expressed. This is a heat shock protein that aids in protein folding. Expression of heat shock proteins could mean the species has effective defense mechanisms in times of stress.
 
 **Taxonomic Assignment.** Phylophlan attempted to assign a taxonomy to each of the bins. Out of the 58 bins, 20 were assigned to a taxonomy (Table 9). As for the rest of the bins, they are “close to an SGB not present in the SGB.Jan21 database”. This could signify novel species that have yet to be described. Of the assigned bins, fifteen of the bins were labeled as Proteobacteria, one as Firmicutes, one as Cyanobacteria and four as Actinobacteria.
@@ -75,8 +77,11 @@ Looking at the genes expressed can aid in understanding how well the microbial b
 **Table 8.** Result of gene annotation for bin 17 from sample SRR4342133
 ![bin17_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/98948ef0-ea76-4443-bdc2-c94278065ec9)
 
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/f7e77c04-359d-44f9-b217-8d58cbb84b1a)
+**Figure 3.** Venn diagram representing the common genes between five bins  
+
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/108e6e3d-ab9c-4abe-aee3-a485abd108b5)
-**Figure 3.** The expressed genes for each bin
+**Figure 4.** The expressed genes for each bin
 
 **Table 9.** Taxonomic Placement for each bin. 38 bins were omitted, as they were not assigned a taxonomy
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/df344093-c58d-4482-a40c-1897635b0749)
