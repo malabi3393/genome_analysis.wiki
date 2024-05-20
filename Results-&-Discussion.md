@@ -16,33 +16,69 @@ The quality of the bins were assessed and filtered based on their completeness a
 **Differential Gene Expression.** BWA aligned the DNA samples to the RNA reads, and HTSeq counted the frequency of each expressed gene (Figure 3). This can identify the specific roles each bin in hypoxic marine environments. For each bin, the majority of genes were either not aligned, indicating the read is not aligned to the reference genome or contained no feature, meaning the read could not be assigned to a feature.  
 Looking at the genes expressed can aid in understanding how well the microbial bins function in low oxygen stress. For example, in bin 17 the gene DnaK chaperone is expressed. This is a heat shock protein that aids in protein folding. Expression of heat shock proteins could mean the species has effective defense mechanisms in times of stress.
 
-**Taxonomic Assignment.** Phylophlan attempted to assign a taxonomy to each of the bins. Out of the 58 bins, 20 were assigned to a taxonomy (Table X). As for the rest of the bins, they are “close to an SGB not present in the SGB.Jan21 database”. This could signify novel species that have yet to be described. Of the assigned bins, fifteen of the bins were labeled as Proteobacteria, one as Firmicutes, one as Cyanobacteria and four as Actinobacteria.
+**Taxonomic Assignment.** Phylophlan attempted to assign a taxonomy to each of the bins. Out of the 58 bins, 20 were assigned to a taxonomy (Table 9). As for the rest of the bins, they are “close to an SGB not present in the SGB.Jan21 database”. This could signify novel species that have yet to be described. Of the assigned bins, fifteen of the bins were labeled as Proteobacteria, one as Firmicutes, one as Cyanobacteria and four as Actinobacteria.
 
 
 
 ## Figures and Tables 
+
+
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/8a1542d5-7419-4f46-ab92-c756da55dcd9)
 
 **Figure 1.** Statistics reported for SRR4342129 read 1 where A: reported status for each statistic, B: Per base sequence quality graph, C: Per sequence quality score graph, D: Per base sequence content, E: Per sequence GC content, F: Per tile sequence quality, G: Per base N content, H: Sequence length distribution, I: Sequence duplication levels, J: Adapter content
 
-**Table 1.** The best quality bins out of the 58 obtained from metagenomes SRR4342129 and SRR4342133. Titled according to the bin number and the metagenome the bin came from. Along with completeness and contamination, the total number of genomes, the mean contig length and the N50 is reported.  
+
+
+**Table 1.** Summary of metagenome statistics reported by QUAST for sample SRR4342129
+
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/a0be4fa9-274e-415f-bc4b-097fa97c3c89)
+
+
+
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/6cf6e81a-c26b-4fe6-9d66-1abb5ac08fa7)
+
+**Figure 2.** Nx graph reported by QUAST for sample SRR4342129
+
+
+
+
+**Table 2.** The total number of contigs obtained from binning. The bins are identified first by their number, then with the suffix 133, indicating the bin was assembled from sample SRR4342133, or suffix 129 from sample SRR4342129
+
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/4b47e808-014d-4da0-bc7f-1cff3000d07e)
+
+
+
+**Table 3.** The best quality bins out of the 58 obtained from metagenomes SRR4342129 and SRR4342133. Titled according to the bin number and the metagenome the bin came from. Along with completeness and contamination, the total number of genomes, the mean contig length and the N50 is reported.  
+
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/87f300ca-2026-4ee4-ab8e-71ad73d28c2f)
 
-**Table 2.**
-![max-width: 10%](https://github.com/malabi3393/genome_analysis/assets/66332965/9b732454-119e-4d3f-98c0-99e3a4ae55bd)
-**Table 3.**
-![bin14_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/d92c3b83-d70c-4b80-8097-0a832523ff47)
-**Table 4.**
+**Table 4.** Result of gene annotation for bin 2 from sample SRR4342133
+
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/ccbbdb97-c27c-4f1c-82dc-90571afbd34b)
+
+
+**Table 5.** Result of gene annotation for bin 14 from sample SRR4342133
+
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/edc0f454-9e83-4f5b-83c3-f46eb7a5c291)
+
+
+**Table 6.** Result of gene annotation for bin 15 from sample SRR4342129
+
 ![bin15_129genes](https://github.com/malabi3393/genome_analysis/assets/66332965/5736bfed-6c72-41a7-8c7e-7faebcb15aaa)
-**Table 5.**
+
+
+**Table 7.** Result of gene annotation for bin 15 from sample SRR4342133
+
 ![bin15_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/a7a8b099-6c1a-4371-ad7d-f9987d67fa1a)
-**Table 6.**
+
+
+**Table 8.** Result of gene annotation for bin 17 from sample SRR4342133
 ![bin17_133genes](https://github.com/malabi3393/genome_analysis/assets/66332965/98948ef0-ea76-4443-bdc2-c94278065ec9)
 
-![heatmap](https://github.com/malabi3393/genome_analysis/assets/66332965/d1e5b6f2-2f1d-4f47-b338-f0ef4aa76c9b)
-**Figure 2.**
+![image](https://github.com/malabi3393/genome_analysis/assets/66332965/108e6e3d-ab9c-4abe-aee3-a485abd108b5)
+**Figure 3.** The expressed genes for each bin
 
-**Table 7.** Taxonomic Placement
+**Table 9.** Taxonomic Placement for each bin. 38 bins were omitted, as they were not assigned a taxonomy
 ![image](https://github.com/malabi3393/genome_analysis/assets/66332965/df344093-c58d-4482-a40c-1897635b0749)
 
 
